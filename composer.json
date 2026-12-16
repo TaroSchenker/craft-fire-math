@@ -1,0 +1,52 @@
+{
+  "name": "ungrindfi/craft-fire-math",
+  "description": "Offline closed-form Coast FIRE, Barista FIRE, Fisher real return, and 30-year Safe Withdrawal Rate (SWR) Twig calculator plugin for Craft CMS 4 & 5.",
+  "type": "craft-plugin",
+  "version": "1.0.0",
+  "keywords": [
+    "craft",
+    "cms",
+    "craftcms",
+    "craft-plugin",
+    "fire",
+    "coast-fire",
+    "barista-fire",
+    "safe-withdrawal-rate",
+    "calculator"
+  ],
+  "license": "MIT",
+  "homepage": "https://ungrindfi.com/",
+  "authors": [
+    {
+      "name": "Taro Schenker",
+      "email": "contact@ungrindfi.com",
+      "homepage": "https://ungrindfi.com/"
+    }
+  ],
+  "support": {
+    "email": "contact@ungrindfi.com",
+    "docs": "https://ungrindfi.com/methodology",
+    "issues": "https://github.com/TaroSchenker/craft-fire-math/issues",
+    "source": "https://github.com/TaroSchenker/craft-fire-math"
+  },
+  "require": {
+    "php": ">=8.0.2",
+    "craftcms/cms": "^4.0 || ^5.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "ungrindfi\\firemath\\": "src/"
+    }
+  },
+  "extra": {
+    "name": "UngrindFi Coast FIRE & SWR Calculator",
+    "handle": "ungrindfi-fire-math",
+    "developer": "UngrindFi",
+    "developerUrl": "https://ungrindfi.com/",
+    "documentationUrl": "https://ungrindfi.com/methodology",
+    "changelogUrl": "https://raw.githubusercontent.com/TaroSchenker/craft-fire-math/main/CHANGELOG.md",
+    "hasCpSettings": false,
+    "hasCpSection": false,
+    "class": "ungrindfi\\firemath\\Plugin"
+  }
+}
